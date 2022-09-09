@@ -1,0 +1,1 @@
+In this lab we learned how to remotely connect to computers on the same network. The ping and IPCONFIG commands were useful for this lab. 
