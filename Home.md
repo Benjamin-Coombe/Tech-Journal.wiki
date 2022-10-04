@@ -2,19 +2,19 @@
 ## Course Journal
 ### [[SYS140-F22]]
 
-*[[Lab #0: Lab #0: Connecting to Cyber.Local Remotely.]]
+*[[Lab #0: Connecting to Cyber.Local Remotely.]]
 
 *[[Lab #1: Data Types]]
 
-# [[Lab #2: Processors]]
+*[[Lab #2: Processors]]
 
-# [[Lab #3: Unknown?]]
+*[[Lab #3: Unknown?]]
 
-# [[Lab #4: Hard Drives]]
+*[[Lab #4: Hard Drives]]
 
-# [[Lab #5: PC Part Purchase]]
+*[[Lab #5: PC Part Purchase]]
 
-# [[Lab #6: Fill out when done]]
+*[[Lab #6: Fill out when done]]
 
 ***
 
