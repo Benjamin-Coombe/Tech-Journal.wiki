@@ -1,0 +1,1 @@
+* 9/15/2022: The goal of this lab was to compare and contrast processors. CPU clock speeds were important in this lab as well as CPU core count and the amount of cache memory. That I am aware of I did not run into any problems with the lab.
