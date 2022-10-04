@@ -1,0 +1,1 @@
+* In this lab we connected to the Cyber.Local machines virtually. I did not find any useful commands during this lab. I also did not run into any problems.
