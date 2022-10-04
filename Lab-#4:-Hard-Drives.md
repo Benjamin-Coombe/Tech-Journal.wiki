@@ -1,0 +1,1 @@
+9/26/2022:In this lab we obtained some additional knowledge on storage technology and the different types of storage. The different types of storage and their benefits and drawbacks is useful information. I did not run into any problems that I can remember.
