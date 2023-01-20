@@ -8,13 +8,10 @@
 
 *[[Lab #2: Processors]]
 
-*[[Lab #3: Unknown?]]
-
 *[[Lab #4: Hard Drives]]
 
 *[[Lab #5: PC Part Purchase]]
 
-*[[Lab #6: Fill out when done]]
 
 ***
 ### NET-150-S23
