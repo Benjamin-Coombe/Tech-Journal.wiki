@@ -1,6 +1,6 @@
 # Ben's Tech Journal
 ## Course Journal
-### [[SYS140-F22]]
+### SYS140-F22
 
 *[[Lab #0: Connecting to Cyber.Local Remotely.]]
 
@@ -17,5 +17,6 @@
 *[[Lab #6: Fill out when done]]
 
 ***
-
+### NET-150-S23
+*[[Lab 1-1 - Network Connectivity testing]]
 # Topics
