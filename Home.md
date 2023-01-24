@@ -16,6 +16,7 @@
 ***
 ### NET-150-S23
 *[[Lab 1-1 - Network Connectivity testing]]
+
 *[[Lab 2-1: Intro to Packet Tracer and Deploying/Pinging Devices]]
 
 # Topics
