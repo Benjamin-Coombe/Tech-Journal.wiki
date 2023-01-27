@@ -1,6 +1,7 @@
 # Ben's Tech Journal
 ## Course Journal
 ### SYS140-F22
+*[[Sample Tech Journal]]
 
 *[[Lab #0: Connecting to Cyber.Local Remotely.]]
 
