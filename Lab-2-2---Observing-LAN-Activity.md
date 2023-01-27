@@ -1,6 +1,6 @@
 * In this lab we learned the role of MAC addresses in LAN communication Observed ARP communication and introduced basic features of Wireshark and traffic analysis
 
-*The ping command was used to send packets to addresses
+* The ping command was used to send packets to addresses
 * IP route show is similar to the IP config command, where it shows information about the host systems network
 
 * I did not run into any notable problems in this lab
