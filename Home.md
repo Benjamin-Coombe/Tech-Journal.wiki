@@ -24,5 +24,5 @@
 
 *[[Lab 3.1 ARP Observation]]
 
-*[[LAB 3-2 - Exploring Broadcast Domains]]
+*[[Lab 3-2 - Exploring Broadcast Domains]]
 # Topics
