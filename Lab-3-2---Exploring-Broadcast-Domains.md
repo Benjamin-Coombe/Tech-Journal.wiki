@@ -3,4 +3,4 @@ In this lab we Observed and explained the importance of ARP and layer 2 broadcas
 ping- sends packets to a given address
 ip route show- shows the ip address of the workstation
 
-I ran into minimal problems
+I ran into the problem that Hayden and I have completely different MAC addresses, we don't know what caused this issue.
