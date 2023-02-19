@@ -1,7 +1,8 @@
-A brief (one sentence) summary describing what you did in the lab.
+* In this lab we configured a network, observed the Layer 2 header changes as a packet crosses a router and recognized the role of the default gateway
 
-Any commands or instructions that you found useful and will need to use again in the future.
+* Empty routers need modules and these modules cover a wide range of use cases. To connect a switch to a sniffer instead of copper straight through you need to use copper cross over
 
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+* At first the switch and the sniffer would not connect with copper straight through. To remedy this I had to use copper cross over.
 
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+* How did you connect to a router?
+To connect to a router you need to turn on the ports that you want to use then you need to match the IP default gateway and the subnet mask.
