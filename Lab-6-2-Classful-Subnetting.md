@@ -1,7 +1,5 @@
-We used Packet Tracer to Model our /27 networks from scratch. We used both serial links and RIP to allow routers to communicate their routes with one another.
+In this lab we used Packet Tracer to model our /27 networks from scratch  We also used serial links and RIP to allow routers to communicate their routes with one another.
 
-Any commands or instructions that you found useful and will need to use again in the future.
+Subnetting charts are very useful for this type of work. Making sure the ports are on also helps. Make sure that all of the IPs are compatible with the network (i.e. inside of their subnet mask)
 
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+I ran into the issue multiple times that my IP addresses were not compatible with the subnet rereading what I wrote and checking it with the compatible IP addresses for that subnet remedied the issue
