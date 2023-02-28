@@ -34,4 +34,6 @@
 
 *[[Lab 5-1 Routing Lab]]
 
+*[[Lab 6-2 Classful Subnetting]]
+
 # Topics
