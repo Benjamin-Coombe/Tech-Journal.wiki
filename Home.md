@@ -36,4 +36,6 @@
 
 *[[Lab 6-2 Classful Subnetting]]
 
+*[[Midterm]]
+
 # Topics
