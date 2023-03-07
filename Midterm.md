@@ -1,0 +1,1 @@
+[Subnet mask cheat sheat](https://www.aelius.com/njh/subnet_sheet.html)
