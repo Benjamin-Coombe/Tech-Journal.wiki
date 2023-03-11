@@ -38,4 +38,6 @@
 
 *[[Midterm]]
 
+*[[Lab 7-1 VLSM]]
+
 # Topics
