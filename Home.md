@@ -42,7 +42,9 @@
 
 *[[Lab 9-1 More Static Routes]]
 
-*[[Lab 10-1 VLSM]]
+*[[Lab 10-1 RIP lab]]
+
+*[[Lab 10-2]]
 
 
 # Topics
