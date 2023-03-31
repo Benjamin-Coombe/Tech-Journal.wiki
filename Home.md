@@ -40,4 +40,9 @@
 
 *[[Lab 7-1 VLSM]]
 
+*[[Lab 9-1 More Static Routes]]
+
+*[[Lab 10-1 VLSM]]
+
+
 # Topics
