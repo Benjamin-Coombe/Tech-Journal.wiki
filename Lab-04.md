@@ -6,7 +6,7 @@
 
 * DHCP discover: The DHCP client broadcasts a DHCPDISCOVER message on the network   A DHCP client may also request its last known IP address. If the client is still connected to the network the server can grant the request. This is basically the client asking for an IP address
 
-*DHCPDISCOVER:DHCP server reserves an IP address for the client and makes a lease offer by sending a DHCPOFFER message to the client. This message contains the client's MAC address, the IP address that the server is offering, the subnet mask, the lease duration, and the IP address of the DHCP server making the offer. This is the server offering the client an IP address.
+* DHCPDISCOVER:DHCP server reserves an IP address for the client and makes a lease offer by sending a DHCPOFFER message to the client. This message contains the client's MAC address, the IP address that the server is offering, the subnet mask, the lease duration, and the IP address of the DHCP server making the offer. This is the server offering the client an IP address.
 
 * DHCPREQUEST: In response to the DHCP offer, the client replies with a DHCPREQUEST message, broadcast to the server,[a] requesting the offered address. A client can receive DHCP offers from multiple servers, but it will accept only one DHCP offer. Before claiming an IP address, the client will broadcast an ARP request, in order to find if there is another host present in the network with the proposed IP address. If there is no reply, this address does not conflict with that of another host, so it is free to be used. This is the client accepting the IP address
 
