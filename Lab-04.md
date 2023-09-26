@@ -1,6 +1,6 @@
 * In this lab we configured DHCP for our domain, dhcp automatically assigns IP addresses to devices that connect to the network
 
-* Start ssh-ing into DHCP01 from AD01 instead of directly interacting with it. [https://www.linux.com/training-tutorials/understanding-and-using-systemd/](systemctl) is how you start stop and look at the status of a program
+* Start ssh-ing into DHCP01 from AD01 instead of directly interacting with it. [systemd](https://www.linux.com/training-tutorials/understanding-and-using-systemd/) is how you start stop and look at the status of a program
 
 * Remember passwords or write them down. For whatever reason logs were not created of wks01's DHCP information
 
