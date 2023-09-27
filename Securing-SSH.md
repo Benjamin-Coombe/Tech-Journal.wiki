@@ -1,0 +1,1 @@
+To remove root access when someone is "ssh-ing" into your workstation go to the file /etc/ssh/sshd_config. When there, a line should start with "PermitRootLogijn" change the yes that is on that line to a no. Save and exit the file. Now there should be no way to login with root.
