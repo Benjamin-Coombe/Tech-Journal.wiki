@@ -62,4 +62,6 @@ SYS-255
 
 *[[Lab 04]]
 
+*[[Securing SSH]]
+
 # Topics
