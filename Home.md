@@ -66,4 +66,7 @@ SYS-255
 
 *[[Prep for exam]]
 
+*[[Lab Server Core & Remote Administrator Tools]]
+
+*[[DHCP is Down!]]
 # Topics
