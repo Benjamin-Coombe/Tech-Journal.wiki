@@ -9,4 +9,10 @@ To verify domain connection on the windows side go to the domain controller and 
 
 ***
 ## Apache installation & firewall
+The first step to installing apache is to run the command to actually install it `sudo yum install -y httpd`
+After that you need to open the firewall to http and https traffic `firewall-cmd --add-service=http --permanent` and `firewall-cmd --add-service=https --permanent` are the commands to open the traffic for these services. For these to be in effect a reload of the firewall will be required, the command to do this is  `firewall-cmd --reload`
 
+To start if you navigate to your website you will get the default apache webpage to configure this to your liking use the command `sudo rm /etc/httpd/conf.d/welcome.conf`. To add your own message use the command `sudo nano /var/www/html/index.html` then write a message and save, this will be what people see when they visit your page.
+
+PHP allows scripts to be used on a web page to install it use the command `sudo yum install -y php`
+You may need to restart httpd to do that run the command `sudo systemctl restart httpd`
