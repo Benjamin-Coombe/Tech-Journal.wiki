@@ -79,4 +79,6 @@ SYS-265
 
 [[lab 00]]
 
+[[lab 01]]
+
 # Topics
