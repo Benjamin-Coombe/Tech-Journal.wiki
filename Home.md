@@ -79,6 +79,6 @@ SYS-265
 
 [[lab 00]]
 
-[[lab-01]]
+[[lab-01 Network Management]]
 
 # Topics
