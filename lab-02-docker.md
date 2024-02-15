@@ -1,5 +1,5 @@
 ## 1. Network Config
-[[yaml config]]
+[yaml config](https://github.com/Benjamin-Coombe/Tech-Journal/blob/main/yaml.config)
 
 ***
 
@@ -29,11 +29,11 @@
 
 `nano index.html`
 
-[[index.html]]
+[index.html](https://github.com/Benjamin-Coombe/Tech-Journal/blob/main/index.html)
 
 `nano docker-compose.yml`
 
-[[docker-compose.yml]]
+[docker-compose.yml](https://github.com/Benjamin-Coombe/Tech-Journal/blob/main/docker-compose.yml)
 
 `docker-compose up -d`
 
