@@ -10,12 +10,7 @@
 ### [[SYS-255]]
 
 ***
-SYS-265
+### [[SYS-265]]
 
-[[lab 00]]
-
-[[lab-01 Network Management]]
-
-[[lab-02 docker]]
 
 # Topics
