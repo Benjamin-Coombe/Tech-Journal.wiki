@@ -1,6 +1,8 @@
 # Ben's Tech Journal
 ## Course Journal
 
+### *[[Sample Tech Journal]]
+
 ### [[ SYS140-F22]]
 
 ***
