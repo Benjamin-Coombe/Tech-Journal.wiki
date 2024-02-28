@@ -46,7 +46,7 @@ Copy it then when puttied in right click once when prompted it will appear as if
 
 `git push` - You will be prompted to login here. Use the generated token from previous steps. This finalizes the git commit command.
 
-`git clone https://github.com/YourRepoHere/` - clones a github repository to your computer.
+`git clone https://github.com/YourRepoHere/` - clones a github repository to your computer. This creates a local git directory that is used to push and pull from your remote repository
 
 `git pull` pulls any new edits to the repository that you have cloned
 
