@@ -21,7 +21,7 @@ Windows - [here](https://git-scm.com/download/win)
 ***
 
 ## Generating Personal Access Tokens
-Go [here](https://github.com/settings/tokens) OR navigate yourself to github.com > Account Settings > Developer Settings > Personal Access Tokens > Tokens (classic). Do not create a fine grained token that is not what we want.
+Go [here](https://github.com/settings/tokens) OR navigate yourself to `github.com` > `Account Settings` > `Developer Settings` > `Personal Access Tokens` > `Tokens (classic)`. Do not create a fine grained token that is not what we want.
 
 **Generate a token and DO NOT LOSE IT !! (very important)**
 
@@ -55,7 +55,7 @@ Copy it then when puttied in right click once when prompted it will appear as if
 ***
 
 ## Generating RSA Key Pair
-ssh-keygen -t rsa -C "sys265"
+`ssh-keygen -t rsa -C "sys265"`
 
 Do not give it a password
 
